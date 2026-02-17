@@ -5,7 +5,7 @@
 ## Login
 - Link to sign up page
 
-## Sign up
+## Sign up **Done**
 - Request a username, email, and password
 
 ## Profile
@@ -30,7 +30,7 @@
 - If the user won a spot, link to a registration page
 - If the user didn't win a spot, link to a waiting list page (01.05.01)
 - Link to the organizer profile
-- *administrators*: present a button to view all notifications sent (03.07.01)
+- *administrators*: present a button to view all notifications sent (03.08.01)
 - *administrators*: present an event delete button (03.01.01).
 
 ## Registration Page
@@ -88,7 +88,3 @@
 - When either an event or profile is selected, take the admin to the corresponding event or profile page with an admin-specific 'remove' button (03.01.01, 03.02.01, 03.07.01). Alternatively, have two buttons at the top of the ListView: 'view details', and 'delete'.
 - Have a delete button on the image ListView to delete the image
 - When deleting an image, in reality, replace the image with a blank image (03.03.01)
-
-# US still needing to be implemented in the above structure:
-
-US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
