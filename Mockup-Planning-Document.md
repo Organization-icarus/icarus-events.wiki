@@ -5,23 +5,27 @@
 ## Login
 - Link to sign up page
 
-## Sign up \*Done\*
+## Sign up \*Alex\*
 - Request a username, email, and password
 
-## Profile
+## Profile \*Alex\*
 - Provide/update profile details (name, email, etc) (01.02.01, 01.02.02)
 - *administrators*: present a profile delete button (03.02.01, 03.07.01)
 
 ## QR Code Page
 - Links to your camera to determine which Event Details Page to navigate to (01.06.01)
 
-## Event List Page
+## Event List Page \*Alex\*
 - Present a list of events (01.01.03)
 - Each event links to an event details page
 - Filter events (01.01.04)
 - Search bar to find event by event details (01.06.02)
 
-## Event Details Page
+## Registered Events \*Alex\*
+- Present past events (01.02.03)
+- Present current events the user is participating in
+
+## Event Details Page 
 - Join/leave waiting list (01.01.01, 01.01.02)
 - Present event details
 - Present event poster (02.04.01)
@@ -68,10 +72,6 @@
 
 ## Entrant Map Page
 - Display where event entrants joined the waiting list from (02.02.02)
-
-## Registered Events
-- Present past events (01.02.03)
-- Present current events the user is participating in
 
 ## Settings
 - Link to notifications settings
