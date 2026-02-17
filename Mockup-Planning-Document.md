@@ -11,6 +11,7 @@
 ## Profile
 - Provide/update profile details (name, email, etc) (01.02.01, 01.02.02)
 - Link to a history of events page (01.02.03)
+- *administrators*: present a profile delete button (03.02.01, 03.07.01)
 
 ## QR Code Page
 - Links to your camera to determine which Event Details Page to navigate to (01.06.01)
@@ -28,6 +29,9 @@
 - If the user has signed up for this event, present the status (TBD, won a spot, didn't win a spot)
 - If the user won a spot, link to a registration page
 - If the user didn't win a spot, link to a waiting list page (01.05.01)
+- Link to the organizer profile
+- *administrators*: present a button to view all notifications sent (03.07.01)
+- *administrators*: present an event delete button (03.01.01).
 
 ## Registration Page
 - Let the user register for an event they won the lottery for (01.05.02)
@@ -47,12 +51,21 @@
 - Optionally limit the number of waiting list entrants (02.03.01)
 - Upload an event poster (02.04.01)
 
-## Event Details (Organizer View)
+## Event Management (Organizer View)
 - Link to a list of entrants
 - Update the event poster (02.04.02)
+- Sample attendees from the entrant list (02.05.02)
+- Draw to replace applicants who reject the invite (02.05.03)
 
 ## Entrant List Page
-- Stores a list of waiting list entrants for a given event (02.02.01)
+- Stores a list of entrants that can be filtered by the following statuses:
+  - Waiting list entrants for a given event (02.02.01)
+  - Chosen entrants who are invited to apply (02.06.01)
+  - Canceled entrants (02.06.02)
+  - Final entrants (02.06.03)
+- Allow entrants to be cancelled (02.06.04)
+- Export entrants in the currently filtered list in CSV format (02.06.05)
+- Send messages to entrants in the currently filtered list (02.07.01, 02.07.02, 02.07.03)
 
 ## Entrant Map Page
 - Display where event entrants joined the waiting list from (02.02.02)
@@ -69,43 +82,13 @@
 - Notify/mute when the user wins/loses the lottery (01.04.01, 01.04.02)
 - Notify/mute notifications from organizers (01.04.03)
 
+## Administrator Dashboard
+- Accessible to the administrator from the home page
+- Present a ListView that can present a list of either events, profiles, or images (03.04.01, 03.05.01)
+- When either an event or profile is selected, take the admin to the corresponding event or profile page with an admin-specific 'remove' button (03.01.01, 03.02.01, 03.07.01). Alternatively, have two buttons at the top of the ListView: 'view details', and 'delete'.
+- Have a delete button on the image ListView to delete the image
+- When deleting an image, in reality, replace the image with a blank image (03.03.01)
+
 # US still needing to be implemented in the above structure:
-
-This is the notification that they "won" the lottery.
-US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
-
-US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
-
-US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
-
-US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
-
-US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
-
-US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
-
-US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
-
-US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
-
-US 02.07.02 As an organizer I want to send notifications to all selected entrants
-
-US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
-
-Admin:
-
-US 03.01.01 As an administrator, I want to be able to remove events.
-
-US 03.02.01 As an administrator, I want to be able to remove profiles.
-
-US 03.03.01 As an administrator, I want to be able to remove images.
-
-US 03.04.01 As an administrator, I want to be able to browse events.
-
-US 03.05.01 As an administrator, I want to be able to browse profiles.
-
-US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
-
-US 03.07.01 As an administrator I want to remove organizers that violate app policy.
 
 US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
