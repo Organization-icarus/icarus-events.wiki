@@ -37,6 +37,9 @@
 - Let the user enter a waiting list for an event they didn't win the lottery for (01.05.01)
 - Indicate the number of users in the waiting list (01.05.04)
 
+## Lottery Guidelines
+- Informs the user about the lottery guidelines (01.05.05)
+
 ## Create Event
 - Generate a QR code (02.01.01)
 - Set a registration period (02.01.04)
@@ -67,10 +70,6 @@
 - Notify/mute notifications from organizers (01.04.03)
 
 # US still needing to be implemented in the above structure:
-
-US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.
-
-US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
 
 This is the notification that they "won" the lottery.
 US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
