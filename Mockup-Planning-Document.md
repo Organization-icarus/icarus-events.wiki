@@ -5,7 +5,7 @@
 ## Login
 - Link to sign up page
 
-## Sign up **Done**
+## Sign up \*Done\*
 - Request a username, email, and password
 
 ## Profile
