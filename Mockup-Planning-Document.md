@@ -10,7 +10,6 @@
 
 ## Profile
 - Provide/update profile details (name, email, etc) (01.02.01, 01.02.02)
-- Link to a history of events page (01.02.03)
 - *administrators*: present a profile delete button (03.02.01, 03.07.01)
 
 ## QR Code Page
@@ -70,8 +69,9 @@
 ## Entrant Map Page
 - Display where event entrants joined the waiting list from (02.02.02)
 
-## Event History Page
+## Registered Events
 - Present past events (01.02.03)
+- Present current events the user is participating in
 
 ## Settings
 - Link to notifications settings
