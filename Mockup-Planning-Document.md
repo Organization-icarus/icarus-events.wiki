@@ -25,7 +25,7 @@
 - Present past events (01.02.03)
 - Present current events the user is participating in
 
-## Event Details Page 
+## Event Details Page \Yifan\*
 - Join/leave waiting list (01.01.01, 01.01.02)
 - Present event details
 - Present event poster (02.04.01)
