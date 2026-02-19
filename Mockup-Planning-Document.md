@@ -80,11 +80,11 @@
 - Personal info / link to profile page
 - Delete profile (01.02.04)
 
-## Notification settings \*Alex\*
+## Notification settings \*Alex\* MERGED INTO SETTINGS
 - Notify/mute when the user wins/loses the lottery (01.04.01, 01.04.02)
 - Notify/mute notifications from organizers (01.04.03)
-
-## Administrator Dashboard
+ 
+## Administrator Dashboard \*Alex\*
 - Accessible to the administrator from the home page
 - Present a ListView that can present a list of either events, profiles, or images (03.04.01, 03.05.01)
 - When either an event or profile is selected, take the admin to the corresponding event or profile page with an admin-specific 'remove' button (03.01.01, 03.02.01, 03.07.01). Alternatively, have two buttons at the top of the ListView: 'view details', and 'delete'.
