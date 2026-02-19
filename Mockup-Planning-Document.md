@@ -73,12 +73,12 @@
 ## Entrant Map Page
 - Display where event entrants joined the waiting list from (02.02.02)
 
-## Settings
+## Settings \*Alex\*
 - Link to notifications settings
 - Personal info / link to profile page
 - Delete profile (01.02.04)
 
-## Notification settings
+## Notification settings \*Alex\*
 - Notify/mute when the user wins/loses the lottery (01.04.01, 01.04.02)
 - Notify/mute notifications from organizers (01.04.03)
 
