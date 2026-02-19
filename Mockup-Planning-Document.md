@@ -38,6 +38,9 @@
 - *administrators*: present an event delete button (03.01.01).
 - *administrators*: Link to the organizer profile
 
+## Event Notifications
+- *administrator* Presents all notifications specific to an event
+
 ## Registration Page \*Bradley\*
 - Let the user register for an event they won the lottery for (01.05.02)
 - Let the user decline the invitation (01.05.03)
@@ -47,6 +50,7 @@
 - Indicate the number of users in the waiting list (01.05.04)
 
 ## Lottery Guidelines
+- Presented as an Alert Dialog instead of its own screen
 - Informs the user about the lottery guidelines (01.05.05)
 
 ## Create Event
