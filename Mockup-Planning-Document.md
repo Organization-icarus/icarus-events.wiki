@@ -12,7 +12,7 @@
 - Provide/update profile details (name, email, etc) (01.02.01, 01.02.02)
 - *administrators*: present a profile delete button (03.02.01, 03.07.01)
 
-## QR Code Page
+## QR Code Page \*Bradley\*
 - Links to your camera to determine which Event Details Page to navigate to (01.06.01)
 
 ## Event List Page \*Alex\*
