@@ -38,7 +38,7 @@
 - *administrators*: present an event delete button (03.01.01).
 - *administrators*: Link to the organizer profile
 
-## Registration Page
+## Registration Page /*Bradley/*
 - Let the user register for an event they won the lottery for (01.05.02)
 - Let the user decline the invitation (01.05.03)
 
