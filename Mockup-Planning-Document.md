@@ -53,7 +53,7 @@
 - Presented as an Alert Dialog instead of its own screen
 - Informs the user about the lottery guidelines (01.05.05)
 
-## Create Event
+## Create Event \*Alex\*
 - Generate a QR code (02.01.01)
 - Set a registration period (02.01.04)
 - Enable/disable the geolocation requirement to sign up for an event (02.02.03)
