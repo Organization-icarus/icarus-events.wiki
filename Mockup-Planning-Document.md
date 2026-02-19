@@ -19,7 +19,6 @@
 - Present a list of events (01.01.03)
 - Each event links to an event details page
 - Filter events (01.01.04)
-- Search bar to find event by event details (01.06.02)
 
 ## Registered Events \*Alex\*
 - Present past events (01.02.03)
@@ -33,6 +32,7 @@
 - If the user won a spot, link to a registration page
 - If the user didn't win a spot, link to a waiting list page (01.05.01)
 - Link to the organizer profile
+- Allow the user to sign up for the event (01.06.02)
 - *administrators*: present a button to view all notifications sent (03.08.01)
 - *administrators*: present an event delete button (03.01.01).
 
