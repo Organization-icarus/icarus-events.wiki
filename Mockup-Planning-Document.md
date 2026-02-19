@@ -14,11 +14,13 @@
 
 ## QR Code Page \*Bradley\*
 - Links to your camera to determine which Event Details Page to navigate to (01.06.01)
+- Accessible from the Event List page
 
 ## Event List Page \*Alex\*
 - Present a list of events (01.01.03)
 - Each event links to an event details page
 - Filter events (01.01.04)
+- Link to the QR code page
 
 ## Registered Events \*Alex\*
 - Present past events (01.02.03)
