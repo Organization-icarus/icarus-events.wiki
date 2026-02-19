@@ -66,7 +66,7 @@
 - Sample attendees from the entrant list (02.05.02)
 - Draw to replace applicants who reject the invite (02.05.03)
 
-## Entrant List Page
+## Entrant List Page/Yifan/
 - Stores a list of entrants that can be filtered by the following statuses:
   - Waiting list entrants for a given event (02.02.01)
   - Chosen entrants who are invited to apply (02.06.01)
@@ -76,7 +76,7 @@
 - Export entrants in the currently filtered list in CSV format (02.06.05)
 - Send messages to entrants in the currently filtered list (02.07.01, 02.07.02, 02.07.03)
 
-## Entrant Map Page
+## Entrant Map Page/Yifan/
 - Display where event entrants joined the waiting list from (02.02.02)
 
 ## Settings \*Alex\*
