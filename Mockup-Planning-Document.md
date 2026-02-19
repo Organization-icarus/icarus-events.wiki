@@ -26,17 +26,17 @@
 - Present past events (01.02.03)
 - Present current events the user is participating in
 
-## Event Details Page \Yifan\*
+## Event Details Page \*Yifan\*
 - Join/leave waiting list (01.01.01, 01.01.02)
 - Present event details
 - Present event poster (02.04.01)
 - If the user has signed up for this event, present the status (TBD, won a spot, didn't win a spot)
 - If the user won a spot, link to a registration page
 - If the user didn't win a spot, link to a waiting list page (01.05.01)
-- Link to the organizer profile
 - Allow the user to sign up for the event (01.06.02)
 - *administrators*: present a button to view all notifications sent (03.08.01)
 - *administrators*: present an event delete button (03.01.01).
+- *administrators*: Link to the organizer profile
 
 ## Registration Page
 - Let the user register for an event they won the lottery for (01.05.02)
