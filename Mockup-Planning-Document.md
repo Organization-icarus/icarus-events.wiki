@@ -42,7 +42,7 @@
 - Let the user register for an event they won the lottery for (01.05.02)
 - Let the user decline the invitation (01.05.03)
 
-## Waiting List Page
+## Waiting List Page \*Bradey\*
 - Let the user enter a waiting list for an event they didn't win the lottery for (01.05.01)
 - Indicate the number of users in the waiting list (01.05.04)
 
