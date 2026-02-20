@@ -1,6 +1,4 @@
-# Proposed Pages
-
-[Figma design](https://www.figma.com/design/w9yMqANPyuMLtud0GigFhu/Project-Part-2?).
+# External Meeting Minutes Tuesday February 17th: Proposed Pages for UI mockups
 
 ## Login
 - Link to sign up page
@@ -60,7 +58,7 @@
 - Optionally limit the number of waiting list entrants (02.03.01)
 - Upload an event poster (02.04.01)
 
-## Event Management (Organizer View)
+## Event Management (Organizer View) \*Alex\*
 - Link to a list of entrants
 - Update the event poster (02.04.02)
 - Sample attendees from the entrant list (02.05.02)
