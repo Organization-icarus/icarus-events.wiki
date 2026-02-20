@@ -1,43 +1,43 @@
-##Scanning QR Code Page  
-Responsibilities:
+## Scanning QR Code Page  
+### Responsibilities:
 Uses Camera to determine which event detail page to navigate to  
-Collaborators:
+### Collaborators:
 Event  
 
-##Sign-Up Page  
-Responsibilities:
+## Sign-Up Page  
+### Responsibilities:
 Request username, email, and password from users and add them to the database  
-Collaborators:
+### Collaborators:
 Entrant
 Admin
 Organizer  
 
-##Profile Page  
-Responsibilities:
+## Profile Page  
+### Responsibilities:
 Display user information
 
 Update profile information  
-Collaborators:
+### Collaborators:
 Entrant
 Admin
 Organizer  
 
-##Settings Page  
-Responsibilities:
+## Settings Page  
+### Responsibilities:
 Link to notification settings
 
 Personal info / link to profile page
 
 Delete profile  
-Collaborators:
+### Collaborators:
 Notifications
 Entrant
 Admin
 Organizer
 Profile Page  
 
-##Entrant List Page  
-Responsibilities:
+## Entrant List Page  
+### Responsibilities:
 Present a list of events
 
 Each event links to an event details page
@@ -45,35 +45,35 @@ Each event links to an event details page
 Filter events
 
 Search bar to find event by event details  
-Collaborators:
+### Collaborators:
 Event
 Entrant  
 
-Log-In Page  
-Responsibilities:
+## Log-In Page  
+### Responsibilities:
 Present a page where a user can enter credentials to login into their account  
-Collaborators:
+### Collaborators:
 Entrant
 Admin
 Organizer  
 
-Entrant Map Page  
-Responsibilities:
+## Entrant Map Page  
+### Responsibilities:
 Display where event entrants joined the waiting list from   
-Collaborators:
+### Collaborators:
 Event
 Organizers
 Entrant  
 
-Event History Page  
-Responsibilities:
+## Event History Page  
+### Responsibilities:
 Present past events  
-Collaborators:
+### Collaborators:
 Events
 Entrant  
 
-Event Details  
-Responsibilities:
+## Event Details  
+### Responsibilities:
 Join/leave waiting list
 
 Present event details
@@ -85,12 +85,12 @@ If user has registered for this event, present the status.
 If user has won spot, link to registration page
 
 If user did not win spot, link to waiting list page  
-Collaborators:
+### Collaborators:
 Organizer
 Entrant  
 
-Create Event Page  
-Responsibilities:
+## Create Event Page  
+### Responsibilities:
 Generate a QR code
 
 Set a registration period
@@ -100,76 +100,76 @@ Enable/disable the geolocation requirement to sign up for an event
 Optionally limit the number of waiting list entrants
 
 Upload an event poster  
-Collaborators:
+### Collaborators:
 Event
 Organizer
 Entrants  
 
-Event List Page  
-Responsibilities:
+## Event List Page  
+### Responsibilities:
 Stores a list of waiting list entrants for a given event  
-Collaborators:
+### Collaborators:
 Organizer
 Event  
 
-Registration Page  
-Responsibilities:
+## Registration Page  
+### Responsibilities:
 Let the user register for an event, if they have won the lottery
 
 Let the user decline invitation  
-Collaborators:
+### Collaborators:
 Entrant
 Event  
 
-Waiting List Page  
-Responsibilities:
+## Waiting List Page  
+### Responsibilities:
 Let the user enter a waiting list for an event they didn't win the lottery for
 
 Indicate the number of users in the waiting list  
-Collaborators:
+### Collaborators:
 Event
 Entrant  
 
-Notification  
-Responsibilities:
+## Notification  
+### Responsibilities:
 Store message information to send to user  
-Collaborators:
+### Collaborators:
 Entrant
 
 Organizer
 
 Admin  
 
-Event  
-Responsibilities:
+## Event  
+### Responsibilities:
 Store information about events (waiting list, schedule, organizer, QR code, poster)  
-Collaborators:
+### Collaborators:
 Entrant
 
 Organizer
 
 Admin  
 
-Entrant  
-Responsibilities:
+## Entrant  
+### Responsibilities:
 Maintains information about entrant (name, email, phone number)
 
 Stores availability information and interests  
-Collaborators:
+### Collaborators:
 Event
 
 Admin
 
 Notification  
 
-Admin  
-Responsibilities:
+## Admin  
+### Responsibilities:
 Remove events, profiles, images, and organizers
 
 Browse events, profiles, images
 
 Review notification logs  
-Collaborators:
+### Collaborators:
 Organizer
 
 Entrant
@@ -178,8 +178,8 @@ Event
 
 Notification  
 
-Organizer  
-Responsibilities:
+## Organizer  
+### Responsibilities:
 Creates new events (QR Codes, posters)
 
 Set event details
@@ -187,7 +187,7 @@ Set event details
 Get event details
 
 Send notifications  
-Collaborators:
+### Collaborators:
 Admin
 
 Entrant
