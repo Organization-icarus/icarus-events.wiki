@@ -1,10 +1,10 @@
-## Scanning QR Code Page  
+## QRCodeActivity  
 ### Responsibilities:
 Uses Camera to determine which event detail page to navigate to  
 ### Collaborators:
 Event  
 
-## Sign-Up Page  
+## SignUpActivity  
 ### Responsibilities:
 Request username, email, and password from users and add them to the database  
 ### Collaborators:
@@ -12,7 +12,7 @@ Entrant
 Admin
 Organizer  
 
-## Profile Page  
+## ProfileActivity  
 ### Responsibilities:
 Display user information
 
@@ -22,7 +22,7 @@ Entrant
 Admin
 Organizer  
 
-## Settings Page  
+## SettingsActivity  
 ### Responsibilities:
 Link to notification settings
 
@@ -36,7 +36,7 @@ Admin
 Organizer
 Profile Page  
 
-## Entrant List Page  
+## EntrantListActivity  
 ### Responsibilities:
 Present a list of events
 
@@ -49,7 +49,7 @@ Search bar to find event by event details
 Event
 Entrant  
 
-## Log-In Page  
+## LogInActivity  
 ### Responsibilities:
 Present a page where a user can enter credentials to login into their account  
 ### Collaborators:
@@ -57,7 +57,7 @@ Entrant
 Admin
 Organizer  
 
-## Entrant Map Page  
+## EntrantMapActivity  
 ### Responsibilities:
 Display where event entrants joined the waiting list from   
 ### Collaborators:
@@ -65,14 +65,14 @@ Event
 Organizers
 Entrant  
 
-## Event History Page  
+## EventHistoryActivity 
 ### Responsibilities:
 Present past events  
 ### Collaborators:
 Events
 Entrant  
 
-## Event Details  
+## EventDetailsActivity 
 ### Responsibilities:
 Join/leave waiting list
 
@@ -89,7 +89,7 @@ If user did not win spot, link to waiting list page
 Organizer
 Entrant  
 
-## Create Event Page  
+## CreateEventActivity  
 ### Responsibilities:
 Generate a QR code
 
@@ -105,14 +105,14 @@ Event
 Organizer
 Entrants  
 
-## Event List Page  
+## EventListActivity 
 ### Responsibilities:
 Stores a list of waiting list entrants for a given event  
 ### Collaborators:
 Organizer
 Event  
 
-## Registration Page  
+## RegistrationActivity 
 ### Responsibilities:
 Let the user register for an event, if they have won the lottery
 
@@ -121,7 +121,7 @@ Let the user decline invitation
 Entrant
 Event  
 
-## Waiting List Page  
+## WaitingListActivity   
 ### Responsibilities:
 Let the user enter a waiting list for an event they didn't win the lottery for
 
