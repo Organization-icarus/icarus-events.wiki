@@ -1,3 +1,75 @@
+## CalendarSelectActivity
+### Responsibilities:
+Select a date to be used as the registration period start or end date
+### Collaborators:
+CreateEventActivity
+Event
+
+## EventManagementActivity
+### Responsibilities:
+Provide options to manage event properties
+### Collaborators:
+Event
+
+## UpdatePosterActivity
+### Responsibilities:
+Change the poster image associated with a given event
+### Collaborators:
+Event
+
+## SampleAttendeesActivity
+### Responsibilities:
+Change the number of entrants that can be selected from the waiting list
+### Collaborators:
+Event
+
+## ReplaceDeclinedAttendeesActivity
+### Responsibilities:
+Replace attendees who have declined their offer to attend an event with a new entrant from the waiting list
+### Collaborators:
+Event
+Entrant
+
+## EventNotificationActivity
+### Responsibilities:
+Display all notifications sent to attendees for an event
+### Collaborators:
+Event
+Notification
+
+## SendMessageDialog
+### Responsibilities:
+Send a message to a specific group of entrants related to an event
+### Collaborators:
+Notification
+Entrant
+Event
+
+## CancelConfirmDialog
+### Responsibilities:
+Confirm the choice for removing entrants from the waiting list
+### Collaborators:
+Event
+Entrant
+
+## LotteryGuidelinesDialog
+### Responsibilities:
+Display lottery guidelines to entrant
+### Collaborators:
+N/A
+
+## AdministratorDashboardActivity  
+### Responsibilities:  
+Display all available events and provide an option to remove an event
+
+Display all users and provide an option to remove a user
+
+Display all images uploaded and provide an option to remove an image  
+### Collaborators:  
+Event
+Entrant
+Organizer
+
 ## QRCodeActivity  
 ### Responsibilities:
 Uses Camera to determine which event detail page to navigate to  
