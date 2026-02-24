@@ -1,2 +1,1 @@
 [View Product Backlog](https://github.com/Organization-icarus/icarus-events/blob/main/doc/Product%20Backlog.pdf)
-<img src="https://github.com/user-attachments/assets/63f36e5c-4d68-432c-8991-80dd26fcce53" width="100%" />
