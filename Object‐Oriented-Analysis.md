@@ -72,7 +72,7 @@ Organizer
 
 ## QRCodeActivity  
 ### Responsibilities:
-Uses Camera to determine which event detail page to navigate to  
+Uses Camera to determine which event detail activity to navigate to  
 ### Collaborators:
 Event  
 
@@ -98,7 +98,7 @@ Organizer
 ### Responsibilities:
 Link to notification settings
 
-Personal info / link to profile page
+Personal info / link to profile activity
 
 Delete profile  
 ### Collaborators:
@@ -106,13 +106,13 @@ Notifications
 Entrant
 Admin
 Organizer
-Profile Page  
+ProfileActivity
 
 ## EntrantListActivity  
 ### Responsibilities:
 Present a list of events
 
-Each event links to an event details page
+Each event links to an event details activity
 
 Filter events
 
@@ -123,7 +123,7 @@ Entrant
 
 ## LogInActivity  
 ### Responsibilities:
-Present a page where a user can enter credentials to login into their account  
+Present a activity where a user can enter credentials to login into their account  
 ### Collaborators:
 Entrant
 Admin
@@ -152,11 +152,11 @@ Present event details
 
 Present Event poster
 
-If user has registered for this event, present the status.
+If user has registered for this event, present the status.  
 
-If user has won spot, link to registration page
+If user has won spot, link to registration activity  
 
-If user did not win spot, link to waiting list page  
+If user did not win spot, link to waiting list activity  
 ### Collaborators:
 Organizer
 Entrant  
