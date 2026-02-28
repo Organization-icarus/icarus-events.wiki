@@ -248,3 +248,16 @@ Double check format with TA before submission.
 - Project is linked to Firebase
 - Unify the coding conventions (naming)
 - 3 XMl files: colours.xml (unifies colours for app UI, no more than 5), font.xml (decide which font to use in the app), fontsize.xml (define sizes for heading, subheading, text, etc.)
+
+# Meeting Minutes February 29
+Items to address:
+- Our GitHub workflow (when to branch, who merges, etc)
+- Our coding conventions
+  - Line length
+  - Variable naming
+  - Commenting
+  - Javadoc template
+- Distributing the work
+  - Choose 2 project leads for tasks like scheduling, handling merges, etc
+  - What we each want to specialize on
+
