@@ -260,4 +260,8 @@ Items to address:
 - Distributing the work
   - Choose 2 project leads for tasks like scheduling, handling merges, etc
   - What we each want to specialize on
+  - Making color xml files
+  - Linking the project to Firebase
+  - Creating an empty project
+  - 
 
