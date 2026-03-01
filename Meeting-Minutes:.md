@@ -271,9 +271,9 @@ Items to address:
 - Roles:
   - Alex: UI, testing, consistency, formatting, and ensuring our work meets deliverable requirements, code 
   - Ben H: UML, database management, testing, code
-  - Ben S: UML, merge requests, code
-  - Bradley: UI, consistency, formatting, and ensuring our work meets deliverable requirements, code
-  - Kito: Product backlog, assigning work, database management, merge requests, code  
-  - Yifan: UI, merge requests, code
+  - Ben S*: UML, merge requests, code
+  - Bradley*: UI, consistency, formatting, and ensuring our work meets deliverable requirements, code
+  - Kito*: Product backlog, assigning work, database management, merge requests, code  
+  - Yifan*: UI, merge requests, code
 
 
