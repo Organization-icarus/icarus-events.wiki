@@ -267,7 +267,7 @@ Items to address:
   - Creating an empty project
 
 ## Minutes
-- Tasks: merge requests, organizing group efforts, tests, code, consistency and formatting
+- Tasks: merge requests, organizing group efforts, tests, code, consistency and formatting, database management
 
 - Roles:
   - Alex: UI 
