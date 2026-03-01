@@ -267,14 +267,13 @@ Items to address:
   - Creating an empty project
 
 ## Minutes
-- Tasks: merge requests, organizing group efforts, tests, code
 
 - Roles:
-  - Alex: UI, testing, consistency, formatting, and ensuring our work meets deliverable requirements 
-  - Ben H: UML, database management
-  - Ben S: UML, merge requests
-  - Bradley: UI, consistency, formatting, and ensuring our work meets deliverable requirements
-  - Kito: Product backlog, assigning work, database management  
-  - Yifan: UI, merge requests
+  - Alex: UI, testing, consistency, formatting, and ensuring our work meets deliverable requirements, code 
+  - Ben H: UML, database management, testing, code
+  - Ben S: UML, merge requests, code
+  - Bradley: UI, consistency, formatting, and ensuring our work meets deliverable requirements, code
+  - Kito: Product backlog, assigning work, database management, merge requests, code  
+  - Yifan: UI, merge requests, code
 
 
