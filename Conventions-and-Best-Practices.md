@@ -3,7 +3,8 @@
 - `methodNames()` are camelCase
 - `CONSTANT_NAMES` are CAPITALIZED
 - `ClassNames` are PascalCase
-- Max line length?
+- Max line length = 80 chars
+- Indentation: 4 spaces
 - Give all objects meaningful names
   - Methods are named after verbs
 
