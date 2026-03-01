@@ -270,10 +270,10 @@ Items to address:
 - Tasks: merge requests, organizing group efforts, tests, code, consistency and formatting,
 
 - Roles:
-  - Alex: UI 
+  - Alex: UI, testing 
   - Ben H: UML, database management
   - Ben S: UML
-  - Bradley: UI
+  - Bradley: UI, consistency, formatting, and ensuring our work meets deliverable requirements
   - Kito: Product backlog, assigning work, database management  
   - Yifan: UI
 
