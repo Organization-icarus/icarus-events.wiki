@@ -8,9 +8,7 @@
   - Methods are named after verbs
 
 ## Android Studio
-- How do we want to name our classes?
-- How do we want to name our methods?
-- How do we want to name our corresponding xml files?
+- For each class (e.g., `MainActivity`), the corresponding .xml layout file is named like so: `activity_main.xml`.
 
 ## Javadoc syntax
 ```
