@@ -249,7 +249,9 @@ Double check format with TA before submission.
 - Unify the coding conventions (naming)
 - 3 XMl files: colours.xml (unifies colours for app UI, no more than 5), font.xml (decide which font to use in the app), fontsize.xml (define sizes for heading, subheading, text, etc.)
 
-# Meeting Minutes February 29
+# Meeting Minutes March 1
+
+## Agenda
 Items to address:
 - Our GitHub workflow (when to branch, who merges, etc)
 - Our coding conventions
@@ -263,5 +265,16 @@ Items to address:
   - Making color xml files
   - Linking the project to Firebase
   - Creating an empty project
-  - 
+
+## Minutes
+- Tasks: merge requests, organizing group efforts, tests, code, consistency and formatting
+
+- Roles:
+  - Alex: UI 
+  - Ben H: UML
+  - Ben S: UML
+  - Bradley: UI
+  - Kito: Product backlog, assigning work,  
+  - Yifan: UI
+
 
