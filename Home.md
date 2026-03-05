@@ -10,5 +10,5 @@ Welcome to the icarus-events wiki!
 ## Standards and Best Practises
 * [Code Standards](1.1-Code-Standards)
 * [UI Standards](1.2-UI-Standards)
-* [GitHub Standards](https://github.com/Organization-icarus/icarus-events/wiki/1.3-Code-Cheat-Sheet)
-* [Product Backlog Standards](https://github.com/Organization-icarus/icarus-events/wiki/1.4-How-to-use-the-Product-Backlog)
+* [GitHub Standards](1.3-GitHub-Standards)
+* [Product Backlog Standards](1.4-Product-Backlog-Standards)
