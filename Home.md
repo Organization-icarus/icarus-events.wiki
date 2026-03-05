@@ -8,7 +8,7 @@ Welcome to the icarus-events wiki!
 * [3-1-2026](https://github.com/Organization-icarus/icarus-events/wiki/0.5-Meeting-Minutes:-3%E2%80%901%E2%80%902026)
 
 ## Standards and Best Practises
-* [Code Standards](code-standards)
+* [Code Standards](1.1 code-standards)
 * [UI Standards](https://github.com/Organization-icarus/icarus-events/wiki/UI-Standards)
 * [GitHub Standards](https://github.com/Organization-icarus/icarus-events/wiki/1.3-Code-Cheat-Sheet)
 * [Product Backlog Standards](https://github.com/Organization-icarus/icarus-events/wiki/1.4-How-to-use-the-Product-Backlog)
