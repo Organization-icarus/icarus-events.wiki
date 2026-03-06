@@ -5,7 +5,7 @@ Welcome to the icarus-events wiki!
 * [2-12-2026](https://github.com/Organization-icarus/icarus-events/wiki/0.2-Meeting-Minutes:-2%E2%80%9012%E2%80%902026)
 * [2-7-2026](https://github.com/Organization-icarus/icarus-events/wiki/0.3-Meeting-Minutes:-2%E2%80%9017%E2%80%902026)
 * [2-26-2026](https://github.com/Organization-icarus/icarus-events/wiki/0.4-Meeting-Minutes:-2%E2%80%9026%E2%80%902026)
-* [3-1-2026](https://github.com/Organization-icarus/icarus-events/wiki/0.5-Meeting-Minutes:-3%E2%80%901%E2%80%902026)
+* [3-1-2026 (Our roles are in this meeting)](https://github.com/Organization-icarus/icarus-events/wiki/0.5-Meeting-Minutes:-3%E2%80%901%E2%80%902026)
 * [3-5-2026](https://github.com/Organization-icarus/icarus-events/wiki/0.6-Meeting-Minutes-03%E2%80%9005%E2%80%9026)
 
 ## Standards and Best Practises
