@@ -1,0 +1,1 @@
+AI tools were used to revise mockup wording, and helping implement parts of `SampleAttendeesActivity`. AI was mainly used for clarification, wording improvement, and partial code assistance. All final edits, implementation decisions, design choices, and submitted content were reviewed and approved by me before being added to the project.
