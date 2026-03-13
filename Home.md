@@ -15,5 +15,3 @@ Welcome to the icarus-events wiki!
 * [GitHub Standards](1.3-GitHub-Standards)
 * [Product Backlog Standards](1.4-Product-Backlog-Standards)
 * [Database Standards](1.5-Database-Standards)
-
-## AI Use
