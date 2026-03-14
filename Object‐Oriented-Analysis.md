@@ -1,3 +1,7 @@
+# Object Oriented Analysis Project Part 3 UML Diagram
+[View UML Diagram](https://github.com/Organization-icarus/icarus-events/blob/main/doc/ProjectPart3UML.pdf)
+
+# Object Oriented Analysis CRC cards
 ## CalendarSelectActivity
 ### Responsibilities:
 Select a date to be used as the registration period start or end date
