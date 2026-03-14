@@ -18,7 +18,7 @@ Welcome to the icarus-events wiki!
 * [AI Standards](1.6-AI-Standards)
 
 ## Project Part 3 Checklist
-- [ ] Addressing Feedback: Address any TA feedback on the previous project part.
+- [X] Addressing Feedback: Address any TA feedback on the previous project part.
 - [ ] Code Base of Prototype: Your source code will be inspected. The code should conform to some consistent coding convention. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
 - [X] Code Documentation: For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 - [X] Test Cases: Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
