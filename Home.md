@@ -21,7 +21,7 @@ Welcome to the icarus-events wiki!
 * [Object-Oriented Analysis](https://github.com/Organization-icarus/icarus-events/wiki/Object%E2%80%90Oriented-Analysis)
 * [Product Backlog](Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups-and-Storyboard-Sequences)
-* [Javadocs](Javadoc-Interface-Documentation)
+* [Javadoc Access Info](Javadoc-Interface-Documentation)
 
 ## Project Part 3 Checklist
 - [X] Addressing Feedback: Address any TA feedback on the previous project part.
