@@ -18,7 +18,7 @@ Welcome to the icarus-events wiki!
 * [AI Standards](1.6-AI-Standards)
 
 ## Deliverables
-* [Object Oriented Analysis](Object-Oriented-Analysis)
+* [Object-Oriented Analysis](Object-Oriented-Analysis)
 * [Product Backlog](Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups-and-Storyboard-Sequences)
 
