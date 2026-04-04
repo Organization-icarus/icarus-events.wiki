@@ -132,7 +132,7 @@ Display events in the EventHistoryActivity and allow the user to interact with t
 Event   
 EventHistoryActivity   
 
-## EventNotificationActivity
+## EventNotificationsActivity
 **Responsibilities:**   
 Display all notifications sent to attendees for an event     
 **Collaborators:**   
@@ -184,7 +184,7 @@ Displays user information and allows them to be selected by a check box
 User   
 OrganizerViewEntrantsOnWaitingListActivity   
 
-## CreateEventActivity  
+## OrganizerCreateEventActivity  
 **Responsibilities:**   
 Generate a QR code
 
@@ -240,7 +240,7 @@ Maintains information about entrant (name, email, phone number, events joined, e
 Event   
 Image   
 
-## ProfileActivity  
+## UserProfileActivity  
 **Responsibilities:**   
 Display user information   
 
@@ -260,7 +260,7 @@ Store information about the currently logged-in user
 **Collaborators:**   
 User   
 
-## SettingsActivity  
+## UserSettingsActivity  
 **Responsibilities:**   
 Allow the user to toggle notification settings and delete their profile   
 **Collaborators:**   
