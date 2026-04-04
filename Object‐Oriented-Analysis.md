@@ -13,62 +13,62 @@ Image
 
 ## AdministratorDashboardEventArrayAdapter
 **Responsibilities:**   
-Display all events in a list on the administrator dashboard   
+Display all events in a list on the administrator dashboard     
 **Collaborators:**   
 AdministratorDashboardActivity  
 Event  
 
 ## AdministratorDashboardImageArrayAdapter
 **Responsibilities:**   
-Display all images in a list on the administrator dashboard 
+Display all images in a list on the administrator dashboard   
 **Collaborators:**   
 AdministratorDashboardActivity  
 Image  
 
 ## AdministratorDashboardUserArrayAdapter
 **Responsibilities:**   
-Display all users in a list on the administrator dashboard 
+Display all users in a list on the administrator dashboard    
 **Collaborators:**   
 AdministratorDashboardActivity  
 User  
 
 ## Comment
 **Responsibilities:**   
-Store information about a comment  
+Store information about a comment    
 **Collaborators:**   
 EventCommentActivity  
 EventCommentAdapter  
 
 ## EntrantEventListActivity 
 **Responsibilities:**   
-Displays a list of events that a user can join.   
+Displays a list of events that a user can join.     
 **Collaborators:**   
 Event  
 EnrantEventListArrayAdapter  
 
 ## EntrantEventListArrayAdapter
 **Responsibilities:**   
-Formats information and allows the user to interact with events in the EntrantEventListActivity
+Formats information and allows the user to interact with events in the EntrantEventListActivity   
 **Collaborators:**   
 Event  
 EnrantEventListArrayAdapter  
 
 ## EntrantMapActivity  
 **Responsibilities:**   
-Display where event entrants joined the waiting list from, the event location, and the entrant range   
+Display where event entrants joined the waiting list from, the event location, and the entrant range     
 **Collaborators:**   
 Event   
 User   
 
 ## Event  
 **Responsibilities:**   
-Store information about events (waiting list, schedule, organizer, QR code, poster)  
+Store information about events (waiting list, schedule, organizer, QR code, poster)    
 **Collaborators:**   
 N/A   
 
 ## EventCommentActivity
 **Responsibilities:**   
-Display all comments for an event and allow the user to make a comment.  
+Display all comments for an event and allow the user to make a comment.    
 **Collaborators:**   
 Comment   
 EventCommentAdapter   
@@ -77,7 +77,7 @@ Event
 
 ## EventCommentAdapter
 **Responsibilities:**   
-Format how comments are displayed on the EventCommentActivity  
+Format how comments are displayed on the EventCommentActivity    
 **Collaborators:**   
 Comment  
 EventCommentActivity  
@@ -96,7 +96,7 @@ If user has registered for this event, present the status.
 
 If user has won spot, link to registration activity  
 
-If user did not win spot, link to waiting list activity  
+If user did not win spot, link to waiting list activity    
 **Collaborators:**   
 User   
 Event    
@@ -105,7 +105,7 @@ EventDetailsAdapter
 
 ## EventDetailsAdapter
 **Responsibilities:**   
-Formats information on event details screen
+Formats information on event details screen   
 **Collaborators:**   
 Event   
 EventDetailsActvity   
@@ -113,13 +113,13 @@ EventField
 
 ## EventField
 **Responsibilities:**   
-Represents a single field of an event with a name and a value   
+Represents a single field of an event with a name and a value     
 **Collaborators:**   
 EventDetailsAdapter   
 
 ## EventHistoryActivity 
 **Responsibilities:**   
-Present past events and show events the user has organized
+Present past events and show events the user has organized   
 **Collaborators:**   
 Events   
 User  
@@ -127,14 +127,14 @@ EventHistoryListArrayAdapter
 
 ## EventHistoryListArrayAdapter
 **Responsibilities:**   
-Display events in the EventHistoryActivity and allow the user to interact with the events
+Display events in the EventHistoryActivity and allow the user to interact with the events   
 **Collaborators:**   
 Event   
 EventHistoryActivity   
 
 ## EventNotificationActivity
 **Responsibilities:**   
-Display all notifications sent to attendees for an event   
+Display all notifications sent to attendees for an event     
 **Collaborators:**   
 Event   
 Notification   
@@ -148,32 +148,32 @@ Event
 
 ## FirestoreCollections
 **Responsibilities:**   
-Stores references to each Firestore database collection, used for testing to switch collections.
+Stores references to each Firestore database collection, used for testing to switch collections.   
 **Collaborators:**   
 N/A
 
 ## HeaderNavBarActivity
 **Responsibilities:**   
-Standardizes the header for each activity in the application
+Standardizes the header for each activity in the application   
 **Collaborators:**   
 N/A  
 
 ## Image
 **Responsibilities:**   
-Stores information about an Image and the logic to remove an image from the database
+Stores information about an Image and the logic to remove an image from the database   
 **Collaborators:**   
 N/A
 
 ## MainActivity
 **Responsibilities:**   
-Checks if the user is in the database. If they are, they are immediately signed in; if not redirect to the UserRegistrationActivity
+Checks if the user is in the database. If they are, they are immediately signed in; if not redirect to the UserRegistrationActivity   
 **Collaborators:**   
 User   
 UserRegistrationActivity   
 
 ## NotificationListAdapter
 **Responsibilities:**   
-Display information about a notification
+Display information about a notification   
 **Collaborators:**   
 N/A   
 
@@ -194,27 +194,27 @@ Enable/disable the geolocation requirement to sign up for an event
 
 Optionally limit the number of waiting list entrants
 
-Upload an event poster  
+Upload an event poster   
 **Collaborators:**   
 Event   
 User     
 
 ## OrganizerEntrantSearchActivity
 **Responsibilities:**   
-Allows the organizer of the event to search all entrants of the event
+Allows the organizer of the event to search all entrants of the event   
 **Collaborators:**   
 Event   
 User   
 
 ## OrganizerManageEventActivity
 **Responsibilities:**   
-Provide options to manage event properties
+Provide options to manage event properties   
 **Collaborators:**   
 Event   
 
 ## OrganizerViewEntrantsOnWaitingListActivity
 **Responsibilities:**   
-Allow orgaizer to view all entrants on waiting list then select an entrant to replace rejected entrants.
+Allow orgaizer to view all entrants on waiting list then select an entrant to replace rejected entrants.   
 **Collaborators:**   
 Event   
 User   
@@ -222,20 +222,20 @@ OrganizerEntrantViewListArrayAdapter
 
 ## QRCodeActivity  
 **Responsibilities:**   
-Uses Camera to determine which event detail activity to navigate to  
+Uses Camera to determine which event detail activity to navigate to    
 **Collaborators:**   
 Event  
 
 ## SampleAttendeesActivity
 **Responsibilities:**   
-Change the number of entrants that can be selected from the waiting list   
+Change the number of entrants that can be selected from the waiting list    
 **Collaborators:**   
 Event   
 User   
 
 ## User
 **Responsibilities:**   
-Maintains information about entrant (name, email, phone number, events joined, events organized, profile image)
+Maintains information about entrant (name, email, phone number, events joined, events organized, profile image)   
 **Collaborators:**   
 Event   
 Image   
@@ -244,13 +244,13 @@ Image
 **Responsibilities:**   
 Display user information   
 
-Update profile information   
+Update profile information    
 **Collaborators:**   
 User  
 
 ## UserRegistrationActivity
 **Responsibilities:**   
-Prompt user to provide information (image, name, email, phone number) and add new user to the database
+Prompt user to provide information (image, name, email, phone number) and add new user to the database   
 **Collaborators:**   
 User   
 
