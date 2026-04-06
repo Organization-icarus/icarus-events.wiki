@@ -26,7 +26,7 @@ Welcome to the icarus-events wiki!
 * [Javadoc Access Info](Javadoc-Interface-Documentation)
 
 ## Project Part 4 Checklist
-- [ ] Addressing feedback: Address any TA feedback on the previous project part.
+- [x] Addressing feedback: Address any TA feedback on the previous project part.
 
 - [ ] Code Base of Prototype: Your source code will be inspected. The code should conform to some consistent coding convention. Maintain the source code in your source repository.
 
@@ -34,7 +34,7 @@ Welcome to the icarus-events wiki!
 
 - [ ] Test Cases: Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-- [ ] Object-Oriented Design: Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
+- [x] Object-Oriented Design: Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
 
 - [ ] Product Backlog: Update the requirements as appropriate. Note which user stories are done at this checkpoint.
 
