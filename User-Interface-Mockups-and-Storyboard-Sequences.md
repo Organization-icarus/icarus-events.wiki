@@ -1,4 +1,7 @@
 # User Interface Mockups
+## Project Part 4 Update
+<img src="https://github.com/Organization-icarus/icarus-events/blob/main/doc/UIDiagram-ProjectPart4.png" width="100%" />
+
 ## Project Part 3 Update
 <img src="https://github.com/user-attachments/assets/48dce7f0-0ec7-4a13-ae9b-5fdc47702f08" width="100%" />
 
@@ -6,6 +9,9 @@
 <img src="https://github.com/user-attachments/assets/11d23676-0349-4ad6-8a8a-6d11e1ff4228" width="100%" />
 
 # Storyboard Sequences
+## Project Part 4 Update
+<img src="https://github.com/user-attachments/assets/48dce7f0-0ec7-4a13-ae9b-5fdc47702f08" width="100%" />
+
 ## Project Part 3 Update
 <img src="https://github.com/user-attachments/assets/ba467bfa-0acc-4814-b23e-99fa533ef701" width="100%" />
 
