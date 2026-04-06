@@ -21,9 +21,9 @@ Welcome to the icarus-events wiki!
 
 ## Deliverables
 * [Object-Oriented Analysis](https://github.com/Organization-icarus/icarus-events/wiki/Object%E2%80%90Oriented-Analysis)
-* [Product Backlog](Product-Backlog) NOT UPDATED
+* [Product Backlog](Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups-and-Storyboard-Sequences) NOT UPDATED
-* [Javadoc Access Info](Javadoc-Interface-Documentation) NOT UPDATED
+* [Javadoc Access Info](Javadoc-Interface-Documentation)
 * [UML Diagram](https://github.com/Organization-icarus/icarus-events/blob/main/doc/ProjectPart4UML.png)
 
 
