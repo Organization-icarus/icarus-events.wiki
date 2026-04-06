@@ -5,4 +5,4 @@
 - `Icarus/docs/allclasses-index.html`
 
 * OR Access by selecting "open in browser" on the allclasses-index.html file in doc/allclasses-index.html 
-- `doc/allclasses-index.html`
+- `doc/javadocs/allclasses-index.html`
