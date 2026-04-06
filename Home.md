@@ -24,6 +24,8 @@ Welcome to the icarus-events wiki!
 * [Product Backlog](Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups-and-Storyboard-Sequences)
 * [Javadoc Access Info](Javadoc-Interface-Documentation)
+* [UML Diagram](https://github.com/Organization-icarus/icarus-events/blob/main/doc/ProjectPart4UML.png)
+
 
 ## Project Part 4 Checklist
 - [x] Addressing feedback: Address any TA feedback on the previous project part.
