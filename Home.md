@@ -40,11 +40,11 @@ Welcome to the icarus-events wiki!
 
 - [ ] User Interface Mockups and Storyboards: Update these diagrams as appropriate.
 
-- [ ] Sprint Planning and Reviews: Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+- [x] Sprint Planning and Reviews: Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
 - [ ] Demonstration: Present an engaging demo. The final demo of your final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo. During the last week of labs you and your team will present this demo in less than 5 minutes to the entire lab. It will be your app live, with your team members. No videos, audio, or powerpoint. Just your live app. Make backup videos of the functionality in case your demo fails. Practice your demo in the lab room ahead of time. Make sure you can present your app by testing the projector and your devices the week before. All teams should participate and be present. Aim for live presentation in 5 minutes. Do not leave early.
 
-- [ ] Tool Use: Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks. There must be consistency across the deliverables at this checkpoint.
+- [x] Tool Use: Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks. There must be consistency across the deliverables at this checkpoint.
 
-- [ ] WOW Factor (Optional) Teams can decide to add their own feature to the project (it must be approved by their Mentor TA). If properly and successfully implemented then it is worth an additional 2% bonus to the overall course grade.
+- [x] WOW Factor (Optional) Teams can decide to add their own feature to the project (it must be approved by their Mentor TA). If properly and successfully implemented then it is worth an additional 2% bonus to the overall course grade.
  
