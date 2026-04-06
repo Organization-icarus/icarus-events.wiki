@@ -38,9 +38,9 @@ Welcome to the icarus-events wiki!
 
 - [x] Object-Oriented Design: Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
 
-- [X] Product Backlog: Update the requirements as appropriate. Note which user stories are done at this checkpoint.
+- [x] Product Backlog: Update the requirements as appropriate. Note which user stories are done at this checkpoint.
 
-- [ ] User Interface Mockups and Storyboards: Update these diagrams as appropriate.
+- [x] User Interface Mockups and Storyboards: Update these diagrams as appropriate.
 
 - [x] Sprint Planning and Reviews: Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
