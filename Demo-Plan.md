@@ -36,11 +36,14 @@
 - **Switch from Alex to Ben phone**
 - Show off the organized events screen
 - Show the Council of Elrond private event
-
-
-- Join private event waitlist
-- Show event details
-- Demo ticket
-- Back to main menu
-- Check registered events
-- 
+- Invites Alex to the event
+- **Switch from Ben to Alex phone**
+- Accepts invite to council of elrond
+- Go to event creation screen
+- Create casting ring into mount doom
+- Demo geolocation (and creating the event)
+  - Set max entrants to 3
+  - Display event QR code
+- ** Switch from Alex to Ben phone**
+- Scan Alex's QR code
+- Delete's Gollum profile
