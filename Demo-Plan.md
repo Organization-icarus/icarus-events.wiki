@@ -4,10 +4,10 @@
 - Enrant: Frodo
 
 ## Roles
-- Ben H: narrating 
+- Ben H: narrating for Ben
 - Ben S: admin, organizer (one phone)
 - Kito: managing screens
-- Bradley: intro, laser, narrating
+- Bradley: intro, laser, narrating for Alex
 - Yifan: managing time
 - Alex: enrant
 
