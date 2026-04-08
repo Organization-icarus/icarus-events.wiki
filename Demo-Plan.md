@@ -17,7 +17,9 @@
 - Frodo starts the app and signs up
 - Frodo browses the events
 - Frodo joins `Bilbo's Birthday` waitlist
-- **SWITCH FROM FRODO TO GANDALF**
+- **SWITCH FROM FRODO TO GANDALF**  
+"As the organizer of Bilbo's birthday, i should check if anyone has joined the waitlist!"  
+"Oh Frodo! What a nice boy, he can come."  
 - Gandalf samples `Bilbo's Birthday`
 - **SWITCH FROM GANDALF TO FRODO**
 - Frodo registers for `Bilbo's Birthday`
@@ -27,7 +29,9 @@
 - Frodo comments on `Bilbo's Birthday`
 - Frodo demonstrates the ticket printout
 - **SWITCH FROM FRODO TO GANDALF**
+"Let me check on some of my other organized events"  
 - Gandalf shows the `Organized Events` screen
+"Oh yes, the secret council, I should invite Frodo!"  
 - Gandalf shows the `Secret Council` event in `Organized Events`
 - Gandalf invites Frodo to the `Secret Council`
 - **SWITCH FROM GANDALF TO FRODO**
