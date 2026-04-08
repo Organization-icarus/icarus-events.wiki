@@ -47,6 +47,6 @@
 - Gandalf deletes Sauron  
 - **SWITCH FROM GANDALF TO FRODO**
 - Frodo displays the `Ring in Mount Doom` QR code
-- **SWITCH FROM FRODO TO GANDALF**
-- Gandalf scans Frodo's QR code
-- Gandalf deletes Gollum and Sauron's profiles
+- **SWITCH FROM FRODO TO GANDALF**  
+- Gandalf scans Frodo's QR code  
+"Destroy the ring?? This looks dangerous, they might need some eagles for that!"  
