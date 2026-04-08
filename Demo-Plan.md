@@ -1,22 +1,43 @@
+## Demo
+- Admin: Gandalf
+- Organizer: Aragorn
+- Enrant: Frodo
+
 ## Roles
 - Ben H: narrating 
-- Ben S: admin (Gandalf), organizer (Aragorn). Will use both on one phone
+- Ben S: admin, organizer (one phone)
 - Kito: managing screens
 - Bradley: intro, laser, narrating
 - Yifan: managing time
-- Alex: enrant (Frodo)
+- Alex: enrant
 
 ## Events
-- Bilbo's birthday
+- Bilbo birthday
+- Weathertop
 - Council of Elrond
   - 9 user waiting list
-- Storming helm's deep
+- Storming 
 - Fall of 
 - Cast ring of fire into Mt. Doom
 
 ## Features to demo:
 - Sign up (phone number, profile picture)
 - Browse events
+- Join the public event waitlist
+- **Switch from Alex to Ben phone**
+- Show sampling process
+- **Switch from Ben to Alex phone**
+- Register for the event
+- Go to registered events
+- Click on the event in registered events
+- Show the comments on the event
+- Comment on the event
+- Show the ticket printout
+- **Switch from Alex to Ben phone**
+- Show off the organized events screen
+- Show the Council of Elrond private event
+
+
 - Join private event waitlist
 - Show event details
 - Demo ticket
