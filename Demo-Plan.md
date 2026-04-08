@@ -1,8 +1,3 @@
-## Demo
-- Admin: Gandalf
-- Organizer: Aragorn
-- Enrant: Frodo
-
 ## Roles
 - Ben H: narrating for Ben
 - Ben S: admin, organizer (one phone)
@@ -16,34 +11,32 @@
 - Weathertop
 - Council of Elrond
   - 9 user waiting list
-- Storming 
-- Fall of 
 - Cast ring of fire into Mt. Doom
 
 ## Features to demo:
-- Sign up (phone number, profile picture)
-- Browse events
-- Join the public event waitlist
-- **Switch from Alex to Ben phone**
-- Show sampling process
-- **Switch from Ben to Alex phone**
-- Register for the event
-- Go to registered events
-- Click on the event in registered events
-- Show the comments on the event
-- Comment on the event
-- Show the ticket printout
-- **Switch from Alex to Ben phone**
-- Show off the organized events screen
-- Show the Council of Elrond private event
-- Invites Alex to the event
-- **Switch from Ben to Alex phone**
-- Accepts invite to council of elrond
-- Go to event creation screen
-- Create casting ring into mount doom
-- Demo geolocation (and creating the event)
-  - Set max entrants to 3
-  - Display event QR code
-- ** Switch from Alex to Ben phone**
-- Scan Alex's QR code
-- Delete's Gollum profile
+- Frodo starts the app and signs up
+- Frodo browses the events
+- Frodo joins Bilbo's Birthday waitlist
+- **SWITCH FROM FRODO TO GANDALF**
+- Gandalf samples Bilbo's Birthday
+- **SWITCH FROM GANDALF TO FRODO**
+- Frodo registers for Bilbo's Birthday
+- Frodo goes to Registered Events
+- Frodo clicks on Bilbo's Birthday in Registered Events
+- Frodo reads the comments section of Bilbo's Birthday
+- Frodo comments on Bilbo's Birthday
+- Frodo demonstrates the ticket printout
+- **SWITCH FROM FRODO TO GANDALF**
+- Gandalf shows the Organized Events screen
+- Gandalf shows the Secret Council event in Organized Events
+- Gandalf invites Frodo to the Secret Council
+- **SWITCH FROM GANDALF TO FRODO**
+- Frodo accepts the invitation to the Secret Council
+- Frodo goes to the Event Creation screen
+- Frodo creates `Ring in Mount Doom` event
+- Frodo demonstrates geolocation while creating `Ring in Mount Doom` event
+  - Frodo sets the max entrants to 3
+- Frodo displays the `Ring in Mount Doom` QR code
+- **SWITCH FROM FRODO TO GANDALF**
+- Gandalf scans Frodo's QR code
+- Gandalf deletes Gollum and Sauron's profiles
