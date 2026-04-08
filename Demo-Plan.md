@@ -28,9 +28,9 @@
 - Frodo reads the comments section of `Bilbo's Birthday`
 - Frodo comments on `Bilbo's Birthday`
 - Frodo demonstrates the ticket printout
-- **SWITCH FROM FRODO TO GANDALF**
+- **SWITCH FROM FRODO TO GANDALF**  
 "Let me check on some of my other organized events"  
-- Gandalf shows the `Organized Events` screen
+- Gandalf shows the `Organized Events` screen  
 "Oh yes, the secret council, I should invite Frodo!"  
 - Gandalf shows the `Secret Council` event in `Organized Events`
 - Gandalf invites Frodo to the `Secret Council`
