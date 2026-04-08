@@ -36,11 +36,11 @@
 - Frodo creates `Ring in Mount Doom` event
 - Frodo demonstrates geolocation while creating `Ring in Mount Doom` event
   - Frodo sets the max entrants to 3
-- **SWTICH FROM FRODO TO GANDALF**
+- **SWTICH FROM FRODO TO GANDALF**  
 "As an admin it is my responsibility to ensure users are not violating the terms and conditions"
-- Gandalf opens `admin dashboard`
-"Sauron?? He's definitely up to no good"
-- Gandalf deletes Sauron
+- Gandalf opens `admin dashboard`  
+"Sauron?? He's definitely up to no good"  
+- Gandalf deletes Sauron  
 - **SWITCH FROM GANDALF TO FRODO**
 - Frodo displays the `Ring in Mount Doom` QR code
 - **SWITCH FROM FRODO TO GANDALF**
