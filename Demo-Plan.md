@@ -13,26 +13,26 @@
   - 9 user waiting list
 - Cast ring of fire into Mt. Doom
 
-## Features to demo:
+## Demo
 - Frodo starts the app and signs up
 - Frodo browses the events
-- Frodo joins Bilbo's Birthday waitlist
+- Frodo joins `Bilbo's Birthday` waitlist
 - **SWITCH FROM FRODO TO GANDALF**
-- Gandalf samples Bilbo's Birthday
+- Gandalf samples `Bilbo's Birthday`
 - **SWITCH FROM GANDALF TO FRODO**
-- Frodo registers for Bilbo's Birthday
-- Frodo goes to Registered Events
-- Frodo clicks on Bilbo's Birthday in Registered Events
-- Frodo reads the comments section of Bilbo's Birthday
-- Frodo comments on Bilbo's Birthday
+- Frodo registers for `Bilbo's Birthday`
+- Frodo goes to `Registered Events`
+- Frodo clicks on `Bilbo's Birthday` in `Registered Events`
+- Frodo reads the comments section of `Bilbo's Birthday`
+- Frodo comments on `Bilbo's Birthday`
 - Frodo demonstrates the ticket printout
 - **SWITCH FROM FRODO TO GANDALF**
-- Gandalf shows the Organized Events screen
-- Gandalf shows the Secret Council event in Organized Events
-- Gandalf invites Frodo to the Secret Council
+- Gandalf shows the `Organized Events` screen
+- Gandalf shows the `Secret Council` event in `Organized Events`
+- Gandalf invites Frodo to the `Secret Council`
 - **SWITCH FROM GANDALF TO FRODO**
-- Frodo accepts the invitation to the Secret Council
-- Frodo goes to the Event Creation screen
+- Frodo accepts the invitation to the `Secret Council`
+- Frodo goes to the `Event Creation` screen
 - Frodo creates `Ring in Mount Doom` event
 - Frodo demonstrates geolocation while creating `Ring in Mount Doom` event
   - Frodo sets the max entrants to 3
